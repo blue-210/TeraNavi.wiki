@@ -5,4 +5,5 @@
 3. TeraNaviAdminをローカルにクローンしてきます。（C:\GitHub\TeraNaviAdmin)
 3. vagrant reloadします。
 4. vagrant provisionします。
-5. http://192.168.33.10/TeraNaviAdmin/indexにアクセス！
+5. TeraNaviAdminにcdして、mvn packageします。
+6. http://192.168.33.10/TeraNaviAdmin/indexにアクセス！
