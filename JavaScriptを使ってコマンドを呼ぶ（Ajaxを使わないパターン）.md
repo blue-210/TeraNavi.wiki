@@ -24,33 +24,4 @@ HTML
 `<button id="send"></button>`
 
 `JS`
-
-$(function(){
-    $("#send").on("click",function(){
-        $.ajax({
-            // urlで飛ばしたいコマンドを指定してあげる
-          url: '/TeraNavi/front/コマンド名',
-          type:'POST',
-        //   Ajaxは基本的にJSONというデータ形式を使うのが一般的。JSONについては後述。
-          dataType: 'json',
-        //   dataでパラメータ名を指定する。コマンド側でgetParameterのときに使います。
-          data:{
-            //   キー:バリューで書く。バリューには変数も使えます。
-             articleId:id,
-             ajax:'true'
-          }
-       })
-    //    成功時の処理
-       .done(function(data) {
-        /* dataにはコマンドでsetResultしたものがJSON形式で返ってきます。
-           たとえば、モーダルを使って「送信しました」と表示させるとか、
-           結果を使ってHTML組み立てたりします。
-        */
-       })
-    //    失敗時の処理
-       .fail(function() {
-        // たとえば、モーダルを使って「送信できませんでした」など。
-        // Bootstrapのモーダルはmodal()メソッドを使って表示させられます。
-       });
-    });
-});
+<script src="https://gist.github.com/blue-210/9902fade98a2d4edac65.js"></script>
